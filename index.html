@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moblie Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="img-logo">
+                <a href="#">
+                    <img src="Images/logo.png" alt="apple">
+                </a>
+            </div>
+            <ul>
+               <li><a href="#">Home</a></li> 
+               <li><a href="#">Products</a></li> 
+               <li><a href="#">News</a></li> 
+               <li><a href="#">About</a></li> 
+               <li><a href="#">Contact</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="about">
+        <div class="about-info">
+            <h1>IPHONE 13 PRO MAX</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque quidem saepe reprehenderit deleniti, dolorum vero?</p>
+            <button>All Produts</button>
+        </div>
+        <div class="about-img">
+            <img id="mainImg" src="Images/1.png" alt="Phone" >
+        </div>
+        </div>
+        <div class="images">
+            <img  id="img1" onclick="chang(this,0)" src="Images/0.png"  alt="">
+            <img id="img2" onclick="chang(this,1)" src="Images/1.png" alt="">
+            <img onclick="chang(this,2)" src="Images/2.png" alt="">
+            <img id="img3" onclick="chang(this,3)" src="Images/3.png" alt="">
+            <img id="img4" onclick="chang(this,4)" src="Images/4.png" alt="">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
